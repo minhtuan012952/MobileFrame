@@ -19,17 +19,25 @@
     <!-- End of Searchbar Code -->
 
   </ion-toolbar>
-  <!-- End of Toolbar -->
+  <!-- End of Toolbar Code -->
+
 
 
   <!-- List Code -->
   <ion-list>
+
     <ion-item *ngFor="let item of items" (click)="itemTapped($event, item)">
-      <ion-icon name="ionic" item-left></ion-icon>
-      {{ item.title }}
+        <ion-avatar item-left>
+          <img src="{{ item.imgpath }}">
+        </ion-avatar>
+        <h2>{{ item.title }}</h2>
+        <p>{{ item.category }}</p>
     </ion-item>
+
   </ion-list>
   <!-- End of List Code -->
+
+
 
 
 </ion-content>
